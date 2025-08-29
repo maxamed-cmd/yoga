@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 20px;
+    background: linear-gradient(to right, white 50%,  #FFEAF5 50%);
+}
+#body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.icons button{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(227, 34, 198);
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+.icons i{
+    font-size: 22px;
+}
+.section2{
+    display: flex;
+    padding-top: -25px;
+    width: 100%;
+    height: 100vh;
+}
+.text{
+    width: 50%;
+    height: 80vh;
+    margin-left: 20px;
+    animation-name: text;
+    animation-duration: 2s;
+}
+/* @keyframes text{
+    0%{ transform: translate(-600px,0px);}
+    100%{ 
+        transform: translate(0px,0px);
+    }
+} */
+.sawir{
+    width: 51.7%;
+    height: 80vh;
+    background-color: #FFEAF5;
+    
+     animation-name: sawir;
+    animation-duration: 2s;
+}
+/* @keyframes sawir{
+    0%{ transform: translate(600px,0px);}
+    
+    
+    100%{ 
+        transform: translate(0px,0px);
+    }
+} */
+.sawir img{
+    width: 400px;
+    height: 400px;
+    padding-left: 10px;
+   animation-name: img;
+    animation-duration: 2s;
+    animation-delay: 3s;
+}
+/* @keyframes img{
+    0%{
+        transform: scale(0.5);
+    }
+    100%{
+        transform: scale(1);
+    }
+} */
+.text h1{
+    font-size: 4em;
+    padding-top: 30px;
+    padding-left: 60px;
+    padding-bottom: 20px;
+    
+}
+.text p{
+    font-size: 20px;
+    padding-bottom: 30px;
+    padding-left: 60px;
+}
+.bt{
+    display: flex;
+    gap: 10px;
+    padding-bottom: 20px;
+    margin-left: 60px;
+}
+.bt1{
+    background-color: #d2058d;
+    color: white;
+    border: none;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+}
+.bt2{
+    border: 1px solid #d2058d ;
+    color:#d2058d ;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+
+
+}
+.icons2{
+    margin-left: 80px;
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+
+}
+.dhe{
+    font-size: 30px;
+    text-align: center;
+}
+.dhee{
+    font-size: 15px;
+    text-align: center;
+    margin-top: 10px;
+    line-height: 20px;
+}
+.me{
+    width: 30%;
+    margin-left: 30px;
+    margin-top: 90px;
+    line-height: 20px;
+}
+.me h3{
+    margin-top: 10px;
+}
+
+
+.f{
+    display: flex;
+}
+
+
+.parm{
+    background-color: #FCE0EF33;
+    width: 100%;
+    height: 55vh;
+    margin-top: 50px;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+    padding-left: 110px;
+    padding-top: 50px;
+}
+.lap{
+    display: flex;
+    gap: 50px;
+}
+.parm h3{
+    padding-left: 450px;
+    padding-top:70px;
+}
+.pol{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    margin-bottom: 120px;
+   
+}
+.pol1{
+    width: 50%;
+   
+}
+.pol2{
+    width: 50%;
+    margin-right: 160px;
+    margin-top: 10px;
+}
+.pol1 img{
+    width: 500px;
+    margin-top: 10px;
+   
+}
+.pol2 h2{
+    text-align: center;
+    font-size: 30px;
+}
+.pol2 p{
+    font-size: 20px;
+    margin-left: 100px;
+    margin-top: 15px;
+    line-height: 30px;
+}
+.sd{
+    width: 100%;
+    height: 50vh;
+    background-color: #FCE0EF33;
+    margin-top: 350px;
+    padding-left: 20px;
+    padding-top: 100px;
+   
+}
+.sd h1{
+    text-align: center;
+    font-size: 29px;
+    padding-top: 0px;
+}
+.sd p{
+    text-align: center;
+    font-size: 15px;
+    padding-top: 10px;
+}
+.sd1 img{
+    width: 130px;
+    height: 150px;
+}
+.flr{
+    width: 30px;
+    height: 30px;
+    background-color: #e472af33;
+    border-radius: 50%;
+    
+}
+.flr i{
+    padding-top: 6px;
+    padding-left: 5px;
+
+}
+.so{
+    display: flex;
+    gap: 100px;
+}
+.so h4{
+    padding-top: 5px;
+}
+
+@media (max-width: 768px) {
+    .section2 {
+        flex-direction: column;
+        height: 900px;
+    }
+}
